@@ -1,0 +1,25 @@
+.video-ads,
+.ytp-ad-module,
+.ytp-ad-overlay-container,
+.ytp-ad-player-overlay,
+.ytp-ad-image-overlay,
+.ytp-ad-text-overlay,
+.ytp-ad-skip-button-container,
+ytd-ad-slot-renderer,
+ytd-display-ad-renderer,
+ytd-promoted-sparkles-web-renderer,
+ytd-promoted-video-renderer,
+ytd-compact-promoted-video-renderer,
+ytd-in-feed-ad-layout-renderer,
+ytd-rich-item-renderer:has(ytd-ad-slot-renderer),
+ytd-rich-section-renderer:has(ytd-ad-slot-renderer),
+tp-yt-paper-dialog:has(ytd-mealbar-promo-renderer) {
+  display: none !important;
+  visibility: hidden !important;
+  opacity: 0 !important;
+  pointer-events: none !important;
+}
+
+html.ytas-active .ad-showing video {
+  visibility: hidden !important;
+}
